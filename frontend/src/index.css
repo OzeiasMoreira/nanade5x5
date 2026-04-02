@@ -1,0 +1,13 @@
+@import "tailwindcss";
+:root {
+    --lol-blue: #0A1428;
+    --lol-blue-2: #1E3A8A;
+    --lol-gold: #C89B3C;
+    --lol-gold-light: #F0E6D2;
+}
+
+body {
+    background: var(--lol-blue);
+    color: var(--lol-gold-light);
+    font-family: Inter, Arial, sans-serif;
+}
